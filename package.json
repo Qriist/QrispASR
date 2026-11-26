@@ -1,11 +1,11 @@
 ﻿{
 	"author": {
-		"email": "Qriist+QristASR@gmail.com",
+		"email": "Qriist+QrispASR@gmail.com",
 		"name": "Qriist",
 		"website": ""
 	},
 	"bugs": {
-		"url": "https://github.com/Qriist/QristASR/issues"
+		"url": "https://github.com/Qriist/QrispASR/issues"
 	},
 	"dependencies": {
 		"Cebolla/Timer": "^1.0.0",
@@ -27,10 +27,10 @@
 	],
 	"license": "",
 	"main": "lib/QrispASR.ahk",
-	"name": "Qriist/QristASR",
+	"name": "Qriist/QrispASR",
 	"repository": {
 		"type": "github",
-		"url": "Qriist/QristASR"
+		"url": "Qriist/QrispASR"
 	},
 	"version": "v0.1.1"
 }
